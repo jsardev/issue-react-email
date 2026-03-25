@@ -4,10 +4,19 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "email:dev": "email dev"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.28.0",
+  "devDependencies": {
+    "@react-email/preview-server": "5.2.10",
+    "react-email": "5.2.10"
+  },
+  "dependencies": {
+    "@react-email/components": "1.0.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
 }
